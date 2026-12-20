@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>קהילת המגשרים באילת וחבל אילות | דיאלוג, גישור ובניית הסכמות</title>
+  <meta name="description" content="אתר הבית של המגשרים המוסמכים באילת וישובי המועצה האזורית חבל אילות — קידום מודעות לגישור, פורום עמיתים ויוזמה להקמת מרכז גישור עירוני.">
+  <meta name="theme-color" content="#141619">
+
+  <!-- Favicon & Social Share Metadata -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/logo.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:site_name" content="קהילת המגשרים באילת וחבל אילות">
+  <meta property="og:title" content="קהילת המגשרים באילת וחבל אילות | דיאלוג, גישור ובניית הסכמות">
+  <meta property="og:description" content="אתר הבית של המגשרים המוסמכים באילת וישובי המועצה האזורית חבל אילות — קידום המודעות לגישור, שיתוף פעולה בין עמיתים ויוזמה להקמת מרכז גישור עירוני.">
+  <meta property="og:image" content="./assets/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="קהילת המגשרים באילת וחבל אילות">
+  <meta name="twitter:description" content="אתר הבית של המגשרים המוסמכים באילת וישובי המועצה האזורית חבל אילות.">
+  <meta name="twitter:image" content="./assets/og-image.svg">
+
+  <!-- Hebrew Typography with font-display: swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme/accessibility flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('gishur_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+        var rawA11y = localStorage.getItem('gishur_a11y');
+        if (rawA11y) {
+          var cfg = JSON.parse(rawA11y);
+          if (cfg.scale && cfg.scale >= 0.85 && cfg.scale <= 1.35) {
+            document.documentElement.style.setProperty('--a11y-scale', String(cfg.scale));
+          }
+          if (cfg.contrast) document.documentElement.classList.add('a11y-high-contrast');
+          if (cfg.grayscale) document.documentElement.classList.add('a11y-grayscale');
+          if (cfg.underline) document.documentElement.classList.add('a11y-underline-links');
+          if (cfg.readableFont) document.documentElement.classList.add('a11y-readable-font');
+          if (cfg.pauseMotion) document.documentElement.classList.add('a11y-pause-animations');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">דלג לתוכן הראשי</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="קהילת המגשרים באילת וחבל אילות — חזרה לראש העמוד">
+        <svg class="brand-emblem" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdrGold" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E8CF96"/>
+              <stop offset="50%" stop-color="#C59D52"/>
+              <stop offset="100%" stop-color="#96712D"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#141619"/>
+          <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="12.75" fill="none" stroke="url(#hdrGold)" stroke-width="1.3" stroke-opacity="0.7"/>
+          <path d="M13 42 C13 26, 24 20, 32 28 C40 20, 51 26, 51 42" fill="none" stroke="url(#hdrGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17 34 C22 22, 42 22, 47 34" fill="none" stroke="url(#hdrGold)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.72"/>
+          <polygon points="32,12 35.2,16.5 32,21 28.8,16.5" fill="url(#hdrGold)"/>
+          <line x1="13" y1="46.5" x2="51" y2="46.5" stroke="#5EB3CE" stroke-width="1.9" stroke-linecap="round"/>
+          <line x1="20" y1="51" x2="44" y2="51" stroke="url(#hdrGold)" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">קהילת המגשרים</span>
+          <span class="brand-sub">אילת וחבל אילות</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="ניווט ראשי">
+        <a href="#mission">מטרת הקבוצה</a>
+        <a href="#community">למה קהילה?</a>
+        <a href="#links">קישורים שימושיים</a>
+        <a href="#documents">מסמכים</a>
+        <a href="#contact">יצירת קשר</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="themeToggle"
+          type="button"
+          class="icon-btn"
+          aria-label="החלפת מצב תצוגה בהיר או כהה"
+          aria-pressed="false"
+          title="מצב בהיר / כהה"
+        >
+          <svg id="themeIconSun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeIconMoon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+          </svg>
+        </button>
+
+        <a
+          href="https://chat.whatsapp.com/GAkhaURZQzy1LHR2X2P67X"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-obsidian header-whatsapp-cta"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98s.74-2.12 1-2.41c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+          </svg>
+          <span>הצטרפות לווטסאפ</span>
+        </a>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="icon-btn mobile-menu-toggle"
+          aria-label="פתח תפריט ניווט"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg id="menuIconOpen" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg id="menuIconClose" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden>
+            <path d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <nav aria-label="ניווט מובייל" class="mobile-nav-list">
+        <a href="#mission" class="mobile-nav-link">מטרת הקבוצה</a>
+        <a href="#community" class="mobile-nav-link">למה קהילה?</a>
+        <a href="#links" class="mobile-nav-link">קישורים שימושיים</a>
+        <a href="#documents" class="mobile-nav-link">מסמכים</a>
+        <a href="#contact" class="mobile-nav-link">יצירת קשר</a>
+        <a
+          href="https://chat.whatsapp.com/GAkhaURZQzy1LHR2X2P67X"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-obsidian mobile-drawer-cta"
+        >
+          הצטרפות לקבוצת הווטסאפ
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <img
+        src="./assets/hero-eilat.jpg"
+        alt="חדר גישור מואר מול ים סוף והרי אילת"
+        class="hero-bg"
+        decoding="async"
+        fetchpriority="high"
+      >
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span dir="ltr">Eilat's Mediators Community</span>
+          </div>
+
+          <h1 class="hero-title">
+            קהילת המגשרים
+            <span class="hero-title-sub">באילת וחבל אילות</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            אתר הבית של המגשרים המוסמכים באילת וישובי המועצה האזורית חבל אילות.
+          </p>
+
+          <p class="hero-desc">
+            שיטה ואלטרנטיבה יעילה, קצרת מועד ואפקטיבית ליישוב סכסוכים ולקידום דיאלוג ממוקד ובונה בכל תחומי החיים.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://chat.whatsapp.com/GAkhaURZQzy1LHR2X2P67X"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.11-1.81-.11-.42-.13-.95-.31-1.64-.61-2.89-1.25-4.78-4.16-4.92-4.35-.14-.19-1.17-1.56-1.17-2.98s.74-2.12 1-2.41c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.45.12.62-.07.17-.19.71-.83.9-1.12.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.21.55.33.07.12.07.69-.17 1.37z"/>
+              </svg>
+              <span>הצטרפות לקבוצת הווטסאפ</span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost-light">
+              ליצירת קשר
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="gold-rule" aria-hidden="true"></div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="section" aria-labelledby="mission-heading">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-kicker">חזון ויעדים</p>
+          <h2 id="mission-heading" class="section-title">מטרת הקבוצה</h2>
+          <p class="section-lead">
+            הקבוצה מיועדת למגשרים מוסמכים באילת המאמינים בכלי הגישור, כשיטה ואלטרנטיבה יעילה, קצרת מועד ואפקטיבית ליישוב סכסוכים וקידום דיאלוג ממוקד ובונה בכל תחומי החיים.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18M4 9l8-4 8 4M6 9l-2 6h4l-2-6zM18 9l-2 6h4l-2-6z"/>
+              </svg>
+            </div>
+            <h3 class="card-title">קידום המודעות לגישור</h3>
+            <p class="card-text">
+              לקדם באילת את המודעות והשימוש בגישור ככלי להתדיינות, יישוב סכסוכים ובניית הסכמות, וכאלטרנטיבה יעילה, חסכונית ומשתפת לכלים המסורתיים בבתי המשפט — תהליכי שיפוט ובוררות.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+              </svg>
+            </div>
+            <h3 class="card-title">פורום מגשרים אילתי</h3>
+            <p class="card-text">
+              הקמת פורום פעיל של מגשרים אילתים ומהאזור לצורך שיתוף פעולה, למידת עמיתים ושדרוג מקצועי מתמשך.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">מרכז גישור עירוני</h3>
+            <p class="card-text">
+              הקמת צוות היגוי מקצועי לקידום היוזמה להקמת מרכז גישור ודיאלוג עירוני בעיר אילת, לטובת כלל תושבי העיר וחבל אילות.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Community Section -->
+    <section id="community" class="section section-tinted" aria-labelledby="community-heading">
+      <div class="container">
+        <div class="community-layout">
+          <div>
+            <p class="section-kicker">כוחה של קהילה</p>
+            <h2 id="community-heading" class="section-title">למה קהילת מגשרים?</h2>
+            <p class="section-lead">
+              קהילה היא קבוצת אנשים המתאגדת לצורך מטרה משותפת, כאשר שיתוף הפעולה ביניהם יאפשר:
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-mark" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13l4 4L19 7"/>
+                  </svg>
+                </span>
+                <span>פיתוח תחומי מומחיות ולמידת עמיתים.</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13l4 4L19 7"/>
+                  </svg>
+                </span>
+                <span>קידום יוזמות והשפעה בקהילה.</span>
+              </li>
+              <li>
+                <span class="check-mark" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13l4 4L19 7"/>
+                  </svg>
+                </span>
+                <span>יצירת כתובת ומענה לתושבי אילת-אילות המאמינים בגישור ודיאלוג קהילתי כדרך חיים.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="community-cards">
+            <!-- WhatsApp Card -->
+            <div class="whatsapp-card">
+              <div>
+                <span class="pill-tag pill-tag-dark">עדכונים בזמן אמת</span>
+                <h3>קבוצת הווטסאפ של הקהילה</h3>
+                <p>
+                  הצטרפות לקבוצת הווטסאפ תאפשר לך לקבל הודעות בזמן אמת על מפגשים, הדרכות ופעילויות לקידום מטרות הקבוצה.
+                </p>
+              </div>
+              <a
+                href="https://chat.whatsapp.com/GAkhaURZQzy1LHR2X2P67X"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+              >
+                <span>להצטרפות לחצו כאן</span>
+                <svg class="rtl-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Forum Card -->
+            <article class="info-card">
+              <div class="info-card-icon sea" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                </svg>
+              </div>
+              <h3 class="card-title">פורום הדיון</h3>
+              <p class="card-text">
+                מרחב בו חברי הקהילה יכולים להעלות רעיונות, הצעות ובקשות בנושאי גישור ופעילות הקהילה, ולהיעזר בידע המצטבר של מגשרים מנוסים לפתרון סכסוכים.
+              </p>
+              <p class="status-note">
+                הפורום הישן ב-Wix הושבת — הדיונים מנוהלים כיום דרך קבוצת הווטסאפ.
+              </p>
+            </article>
+
+            <!-- Municipal Mediation Center Card -->
+            <article class="info-card">
+              <div class="info-card-icon gold" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <h3 class="card-title">יוזמת המרכז העירוני</h3>
+              <p class="card-text">
+                קידום הקמת מרכז גישור ודיאלוג עירוני באילת, שיהווה כתובת מקצועית וקהילתית לתושבי העיר וישובי חבל אילות.
+              </p>
+              <a href="#documents" class="inline-link">
+                <span>לצפייה במסמכי ההקמה</span>
+                <svg class="rtl-flip" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Useful Links Section -->
+    <section id="links" class="section" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="links-header">
+          <div>
+            <p class="section-kicker">מקורות מידע וגופי גישור</p>
+            <h2 id="links-heading" class="section-title">קישורים שימושיים</h2>
+            <p class="section-lead">לחיצה על כל כרטיס תפתח את האתר החיצוני בחלון חדש.</p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="סינון קישורים לפי קטגוריה">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">הכל (9)</button>
+            <button type="button" class="filter-chip" data-filter="gov" aria-pressed="false">גופי מדינה וזכויות (3)</button>
+            <button type="button" class="filter-chip" data-filter="org" aria-pressed="false">ארגונים ומאגרים (6)</button>
+          </div>
+        </div>
+
+        <div id="linksGrid" class="links-grid" aria-live="polite">
+          <!-- Populated via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Documents Repository Section -->
+    <section id="documents" class="section section-tinted" aria-labelledby="documents-heading">
+      <div class="container">
+        <div>
+          <p class="section-kicker">מאגר קבצים מקצועי</p>
+          <h2 id="documents-heading" class="section-title">שיתוף קבצים ומסמכי הקמה</h2>
+          <p class="section-lead">
+            שלושת מסמכי היסוד של הקהילה זמינים כאן ישירות לצפייה בדפדפן או להורדה למכשיר.
+          </p>
+        </div>
+
+        <div class="docs-grid">
+          <!-- PDF 1 -->
+          <article class="doc-card">
+            <div>
+              <div class="doc-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                <span dir="ltr">PDF • 170.37 KB</span>
+              </div>
+              <h3 class="card-title">הקמת מרכז גישור באילת</h3>
+              <p class="doc-meta">עודכן: 24 ביולי 2023 • הועלה ע״י Danny Barkai</p>
+            </div>
+            <div class="doc-actions">
+              <a
+                href="./docs/hakamat-merkaz-gishur-eilat.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-obsidian"
+                aria-label="צפייה בדפדפן במסמך הקמת מרכז גישור באילת"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <span>צפייה בדפדפן</span>
+              </a>
+              <a
+                href="./docs/hakamat-merkaz-gishur-eilat.pdf"
+                download="הקמת מרכז גישור באילת.pdf"
+                class="btn btn-sm btn-outline"
+                aria-label="הורדת המסמך הקמת מרכז גישור באילת"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>הורדה</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PDF 2 -->
+          <article class="doc-card">
+            <div>
+              <div class="doc-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                <span dir="ltr">PDF • 671.25 KB</span>
+              </div>
+              <h3 class="card-title">תדריכי הקמה 2 – יוזמה והקמה</h3>
+              <p class="doc-meta">עודכן: 28 בדצמבר 2022 • הועלה ע״י Danny Barkai</p>
+            </div>
+            <div class="doc-actions">
+              <a
+                href="./docs/tadrich-hakama-2-yozma.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-obsidian"
+                aria-label="צפייה בדפדפן במסמך תדריכי הקמה 2 – יוזמה והקמה"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <span>צפייה בדפדפן</span>
+              </a>
+              <a
+                href="./docs/tadrich-hakama-2-yozma.pdf"
+                download="תדריכי-הקמה-2-יוזמה-והקמה.pdf"
+                class="btn btn-sm btn-outline"
+                aria-label="הורדת המסמך תדריכי הקמה 2 – יוזמה והקמה"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>הורדה</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PDF 3 -->
+          <article class="doc-card">
+            <div>
+              <div class="doc-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                <span dir="ltr">PDF • 840.74 KB</span>
+              </div>
+              <h3 class="card-title">מרכזי גישור ודיאלוג בקהילה</h3>
+              <p class="doc-meta">עודכן: 28 בדצמבר 2022 • הועלה ע״י Danny Barkai</p>
+            </div>
+            <div class="doc-actions">
+              <a
+                href="./docs/merkazey-gishur-vedialog.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-obsidian"
+                aria-label="צפייה בדפדפן במסמך מרכזי גישור ודיאלוג בקהילה"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <span>צפייה בדפדפן</span>
+              </a>
+              <a
+                href="./docs/merkazey-gishur-vedialog.pdf"
+                download="מרכזי גישור ודיאלוג בקהילה.pdf"
+                class="btn btn-sm btn-outline"
+                aria-label="הורדת המסמך מרכזי גישור ודיאלוג בקהילה"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>הורדה</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Contact Details Column -->
+          <div>
+            <p class="section-kicker">נשמח לשמוע מכם</p>
+            <h2 id="contact-heading" class="section-title">ליצירת קשר</h2>
+            <p class="section-lead">
+              לשאלות, הצטרפות לקהילה, שיתופי פעולה או מידע על יוזמת מרכז הגישור העירוני באילת — אפשר לפנות ישירות בטלפון, באימייל או דרך הטופס.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <div class="contact-item-main">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="contact-item-label">טלפון</div>
+                    <a href="tel:+972525340230" class="contact-item-value" dir="ltr">052-5340230</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="052-5340230" aria-label="העתקת מספר הטלפון 052-5340230">העתק</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-main">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                  </div>
+                  <div style="min-width: 0;">
+                    <div class="contact-item-label">אימייל</div>
+                    <a href="mailto:gishureilat@gmail.com" class="contact-item-value" dir="ltr">gishureilat@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="gishureilat@gmail.com" aria-label="העתקת כתובת האימייל gishureilat@gmail.com">העתק</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-main">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                      <circle cx="12" cy="11" r="3"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-label">אזור פעילות</div>
+                    <div class="contact-item-value" style="white-space: normal;">אילת וישובי המועצה האזורית חבל אילות</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div>
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="fullName" class="form-label">שם מלא <span class="req-star" aria-hidden="true">*</span></label>
+                  <input id="fullName" name="fullName" type="text" autocomplete="name" required placeholder="שם פרטי ומשפחה" class="form-input">
+                </div>
+
+                <div class="form-field">
+                  <label for="email" class="form-label">אימייל <span class="req-star" aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com" dir="ltr" class="form-input">
+                </div>
+
+                <div class="form-field">
+                  <label for="phone" class="form-label">מס׳ טלפון נייד</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="050-0000000" dir="ltr" class="form-input">
+                </div>
+
+                <div class="form-field">
+                  <label for="subject" class="form-label">נושא הפנייה</label>
+                  <select id="subject" name="subject" class="form-select">
+                    <option value="הצטרפות לקהילת המגשרים">הצטרפות לקהילת המגשרים</option>
+                    <option value="פנייה בנושא גישור">פנייה בנושא גישור</option>
+                    <option value="יוזמת מרכז גישור עירוני">יוזמת מרכז גישור עירוני</option>
+                    <option value="שיתוף פעולה או נושא אחר">שיתוף פעולה או נושא אחר</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label for="message" class="form-label">פירוט הפנייה</label>
+                <textarea id="message" name="message" rows="4" placeholder="כתבו כאן במה נוכל לסייע..." class="form-textarea"></textarea>
+              </div>
+
+              <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-obsidian">
+                  <span>שליחת פנייה</span>
+                  <svg class="rtl-flip" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                  </svg>
+                </button>
+                <span class="form-hint">מכין הודעה לשליחה אל <span dir="ltr">gishureilat@gmail.com</span></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="brand-emblem" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="ftrGold" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E8CF96"/>
+                <stop offset="50%" stop-color="#C59D52"/>
+                <stop offset="100%" stop-color="#96712D"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="14" fill="#181B20"/>
+            <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="12.75" fill="none" stroke="url(#ftrGold)" stroke-width="1.3" stroke-opacity="0.7"/>
+            <path d="M13 42 C13 26, 24 20, 32 28 C40 20, 51 26, 51 42" fill="none" stroke="url(#ftrGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17 34 C22 22, 42 22, 47 34" fill="none" stroke="url(#ftrGold)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.72"/>
+            <polygon points="32,12 35.2,16.5 32,21 28.8,16.5" fill="url(#ftrGold)"/>
+            <line x1="13" y1="46.5" x2="51" y2="46.5" stroke="#5EB3CE" stroke-width="1.9" stroke-linecap="round"/>
+            <line x1="20" y1="51" x2="44" y2="51" stroke="url(#ftrGold)" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+          </svg>
+          <div>
+            <div class="footer-brand-title">קהילת המגשרים באילת וחבל אילות</div>
+            <div class="footer-brand-sub" dir="ltr">Eilat's Mediators Community</div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="mailto:gishureilat@gmail.com" dir="ltr">gishureilat@gmail.com</a>
+          <a href="tel:+972525340230" dir="ltr">052-5340230</a>
+          <a href="https://chat.whatsapp.com/GAkhaURZQzy1LHR2X2P67X" target="_blank" rel="noopener noreferrer">קבוצת ווטסאפ</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin: 0;">© 2026 קהילת המגשרים באילת וחבל אילות. כל הזכויות שמורות.</p>
+        <nav class="footer-legal-nav" aria-label="קישורים משפטיים ונגישות">
+          <button type="button" class="footer-link-btn" data-open-modal="privacyModal">מדיניות פרטיות</button>
+          <button type="button" class="footer-link-btn" data-open-modal="accessibilityModal">הצהרת נגישות</button>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Accessibility Button -->
+  <button
+    id="a11yFab"
+    type="button"
+    class="a11y-fab"
+    aria-label="פתח תפריט נגישות"
+    aria-expanded="false"
+    aria-controls="a11yPanel"
+    title="כלי נגישות"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="4.5" r="2"/>
+      <path d="M5 8.5h14M12 8.5v5.5M9.5 21l2.5-7 2.5 7"/>
+    </svg>
+  </button>
+
+  <!-- Accessibility Backdrop & Panel -->
+  <div id="a11yBackdrop" class="a11y-backdrop" hidden></div>
+  <section
+    id="a11yPanel"
+    class="a11y-panel"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="a11yPanelTitle"
+    hidden
+  >
+    <div class="a11y-panel-header">
+      <h2 id="a11yPanelTitle" class="a11y-panel-title">התאמות נגישות</h2>
+      <button id="a11yCloseBtn" type="button" class="icon-btn" aria-label="סגור תפריט נגישות">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="a11y-section-label">גודל טקסט</div>
+    <div class="a11y-size-row">
+      <button id="a11yTextDec" type="button" class="a11y-btn" style="justify-content: center;" aria-label="הקטנת גודל הטקסט">א−</button>
+      <button id="a11ySizeReadout" type="button" class="a11y-btn a11y-size-readout" style="justify-content: center;" aria-label="איפוס גודל הטקסט ל-100%" title="איפוס גודל טקסט">100%</button>
+      <button id="a11yTextInc" type="button" class="a11y-btn" style="justify-content: center;" aria-label="הגדלת גודל הטקסט">א+</button>
+    </div>
+
+    <div class="a11y-section-label">תצוגה וקריאות</div>
+    <div class="a11y-toggle-grid">
+      <button type="button" class="a11y-btn" data-a11y-toggle="contrast" aria-pressed="false">
+        <span>ניגודיות גבוהה</span>
+        <span class="a11y-state-dot">כבוי</span>
+      </button>
+      <button type="button" class="a11y-btn" data-a11y-toggle="grayscale" aria-pressed="false">
+        <span>גווני אפור</span>
+        <span class="a11y-state-dot">כבוי</span>
+      </button>
+      <button type="button" class="a11y-btn" data-a11y-toggle="underline" aria-pressed="false">
+        <span>הדגשת קישורים בקו תחתון</span>
+        <span class="a11y-state-dot">כבוי</span>
+      </button>
+      <button type="button" class="a11y-btn" data-a11y-toggle="readableFont" aria-pressed="false">
+        <span>גופן קריא ללא תגים</span>
+        <span class="a11y-state-dot">כבוי</span>
+      </button>
+      <button type="button" class="a11y-btn" data-a11y-toggle="pauseMotion" aria-pressed="false">
+        <span>עצירת אנימציות ומעברים</span>
+        <span class="a11y-state-dot">כבוי</span>
+      </button>
+    </div>
+
+    <button id="a11yResetBtn" type="button" class="a11y-reset-btn">איפוס כל הגדרות הנגישות</button>
+  </section>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacyModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="privacyModalTitle" class="modal-title">מדיניות פרטיות</h2>
+        <button type="button" class="icon-btn" data-close-modal aria-label="סגור מדיניות פרטיות">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <h3>כללי</h3>
+        <p>
+          אתר „קהילת המגשרים באילת וחבל אילות” מכבד את פרטיות המבקרים והפונים. מסמך זה מפרט באופן שקוף אילו פרטים נמסרים ביוזמת המשתמש וכיצד נעשה בהם שימוש.
+        </p>
+
+        <h3>פרטים הנמסרים בטופס יצירת הקשר</h3>
+        <p>
+          בעת מילוי טופס יצירת הקשר באתר (שם מלא, כתובת אימייל, מספר טלפון נייד, נושא הפנייה ופירוט הפנייה), האתר אינו שומר את הפרטים במסד נתונים חיצוני ואינו שולח אותם לשרת צד שלישי; הטופס מכין הודעת דואר אלקטרוני הנשלחת ישירות מאפליקציית המייל של הפונה אל הכתובת <span dir="ltr">gishureilat@gmail.com</span>.
+        </p>
+        <p>
+          המידע המתקבל בפנייה משמש אך ורק לצורך מענה לפנייה, יצירת קשר בנושאי פעילות הקהילה או יוזמת מרכז הגישור העירוני. אנו לא מוכרים, משכירים או מעבירים את פרטי הפונים לגורמים מסחריים או לצדדים שלישיים.
+        </p>
+
+        <h3>אחסון מקומי בדפדפן (Local Storage)</h3>
+        <p>
+          האתר עושה שימוש באחסון מקומי בדפדפן (<code>localStorage</code>) בלבד לשם שמירת העדפות תצוגה שבחרתם באופן יזום: מצב תצוגה בהיר או כהה והתאמות נגישות (כגון גודל טקסט וניגודיות). האתר אינו מפעיל קובצי מעקב פרסומיים (Tracking Cookies).
+        </p>
+
+        <h3>קישורים לאתרים חיצוניים</h3>
+        <p>
+          האתר כולל קישורים לשירותים ואתרים חיצוניים (ובהם קבוצת הווטסאפ של הקהילה ואתרי גישור ממשלתיים ומקצועיים). השימוש באתרים חיצוניים אלה כפוף למדיניות הפרטיות ותנאי השימוש של כל גוף בנפרד.
+        </p>
+
+        <h3>יצירת קשר בנושאי פרטיות</h3>
+        <p>
+          לכל שאלה, בקשה לעיון או מחיקת פנייה שנשלחה אלינו בדוא״ל, ניתן לפנות אלינו בכתובת <a href="mailto:gishureilat@gmail.com" dir="ltr" style="text-decoration: underline;">gishureilat@gmail.com</a> או בטלפון <a href="tel:+972525340230" dir="ltr" style="text-decoration: underline;">052-5340230</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessibility Statement Modal -->
+  <div id="accessibilityModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="accessibilityModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="accessibilityModalTitle" class="modal-title">הצהרת נגישות</h2>
+        <button type="button" class="icon-btn" data-close-modal aria-label="סגור הצהרת נגישות">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <h3>מחויבות לנגישות</h3>
+        <p>
+          קהילת המגשרים באילת וחבל אילות רואה חשיבות עליונה במתן שירות שוויוני, מכבד ונגיש לכלל תושבי האזור והמבקרים באתר, לרבות אנשים עם מוגבלויות.
+        </p>
+
+        <h3>התאמות הנגישות שבוצעו באתר</h3>
+        <p>האתר תוכנן ונבנה תוך שאיפה לעמידה בדרישות התקן הישראלי ת״י 5568 ובהנחיות WCAG 2.1 ברמת AA, וכולל בין היתר:</p>
+        <ul>
+          <li>מבנה סמנטי תקני בעברית (<code>lang="he" dir="rtl"</code>), כותרות מדורגות ואזורי ציון דרך (Landmarks).</li>
+          <li>קישור „דלג לתוכן הראשי” לניווט מהיר במקלדת.</li>
+          <li>תמיכה מלאה בניווט מקלדת (Tab, Shift+Tab, Enter, Esc) והדגשת מיקוד (Focus) ברורה.</li>
+          <li>תפריט נגישות צף המאפשר הגדלה והקטנה של טקסט, מצב ניגודיות גבוהה, גווני אפור, הדגשת קישורים, גופן קריא ועצירת אנימציות — עם שמירת ההעדפות בדפדפן.</li>
+          <li>תמיכה במצב תצוגה בהיר וכהה עם ניגודיות צבעים נאותה, ושטחי מגע נוחים (44×44 פיקסלים ומעלה) במובייל.</li>
+          <li>תיאורי <code>alt</code> ותוויות <code>aria-label</code> לאלמנטים אינטראקטיביים ומסמכי PDF.</li>
+        </ul>
+
+        <h3>סייגים ונגישות מסמכים</h3>
+        <p>
+          מסמכי ה-PDF המוצעים לצפייה ולהורדה באתר הם מסמכי מקור מקצועיים וקהילתיים; ייתכן שחלקם טרם עברו הנגשה מלאה לקוראי מסך. במידה ונתקלתם בקושי בקריאת מסמך או חלק כלשהו באתר, נשמח לספק את המידע בפורמט חלופי ונגיש בהקדם.
+        </p>
+
+        <h3>יצירת קשר בנושאי נגישות</h3>
+        <p>
+          דוא״ל: <a href="mailto:gishureilat@gmail.com" dir="ltr" style="text-decoration: underline;">gishureilat@gmail.com</a><br>
+          טלפון: <a href="tel:+972525340230" dir="ltr" style="text-decoration: underline;">052-5340230</a>
+        </p>
+
+        <div class="owner-notice">
+          <strong>פרטי נגישות ועדכון:</strong><br>
+          • רכז/ת נגישות: ייקבע עם תחילת פעילות הקהילה.<br>
+          • מועד בדיקת נגישות אחרונה: 20.12.2026.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

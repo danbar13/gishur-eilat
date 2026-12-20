@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="סמל קהילת המגשרים באילת וחבל אילות">
+  <defs>
+    <linearGradient id="goldGrad" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8CF96"/>
+      <stop offset="50%" stop-color="#C59D52"/>
+      <stop offset="100%" stop-color="#96712D"/>
+    </linearGradient>
+    <linearGradient id="seaAccent" x1="16" y1="44" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D7B94"/>
+      <stop offset="50%" stop-color="#5EB3CE"/>
+      <stop offset="100%" stop-color="#2D7B94"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural obsidian emblem frame -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#141619"/>
+  <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="12.75" fill="none" stroke="url(#goldGrad)" stroke-width="1.25" stroke-opacity="0.65"/>
+
+  <!-- Two converging arches forming a bridge of dialogue -->
+  <path d="M13 42 C13 26, 24 20, 32 28 C40 20, 51 26, 51 42" fill="none" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Upper unifying bridge span -->
+  <path d="M17 34 C22 22, 42 22, 47 34" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7"/>
+  <!-- Equilibrium apex diamond (consensus & balance) -->
+  <polygon points="32,12 35.2,16.5 32,21 28.8,16.5" fill="url(#goldGrad)"/>
+
+  <!-- Red Sea calm horizon lines -->
+  <line x1="13" y1="46.5" x2="51" y2="46.5" stroke="url(#seaAccent)" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="20" y1="51" x2="44" y2="51" stroke="url(#goldGrad)" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+</svg>

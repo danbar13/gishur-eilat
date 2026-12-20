@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" dir="rtl">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111316"/>
+      <stop offset="60%" stop-color="#171B20"/>
+      <stop offset="100%" stop-color="#122731"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C59D52" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D8BA7A" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C59D52" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="emblemGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8CF96"/>
+      <stop offset="50%" stop-color="#C59D52"/>
+      <stop offset="100%" stop-color="#96712D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="24" fill="none" stroke="#D8BA7A" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="0" y="618" width="1200" height="12" fill="url(#goldLine)"/>
+
+  <!-- Centered Emblem -->
+  <g transform="translate(520, 92) scale(2.5)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="#141619"/>
+    <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="12.75" fill="none" stroke="url(#emblemGold)" stroke-width="1.25" stroke-opacity="0.75"/>
+    <path d="M13 42 C13 26, 24 20, 32 28 C40 20, 51 26, 51 42" fill="none" stroke="url(#emblemGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 34 C22 22, 42 22, 47 34" fill="none" stroke="url(#emblemGold)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7"/>
+    <polygon points="32,12 35.2,16.5 32,21 28.8,16.5" fill="url(#emblemGold)"/>
+    <line x1="13" y1="46.5" x2="51" y2="46.5" stroke="#5EB3CE" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="20" y1="51" x2="44" y2="51" stroke="url(#emblemGold)" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.65"/>
+  </g>
+
+  <text x="600" y="340" text-anchor="middle" fill="#FAF9F5" font-family="Frank Ruhl Libre, Georgia, serif" font-size="60" font-weight="700">קהילת המגשרים באילת וחבל אילות</text>
+  <text x="600" y="405" text-anchor="middle" fill="#D8BA7A" font-family="Heebo, Arial, sans-serif" font-size="26" font-weight="400">אתר הבית של המגשרים המוסמכים באילת וישובי המועצה האזורית חבל אילות</text>
+  <line x1="360" y1="455" x2="840" y2="455" stroke="url(#goldLine)" stroke-width="1.5"/>
+  <text x="600" y="510" text-anchor="middle" fill="#A9B3BC" font-family="Heebo, Arial, sans-serif" font-size="21" font-weight="400">דיאלוג • גישור • בניית הסכמות | 052-5340230</text>
+</svg>

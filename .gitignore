@@ -1,0 +1,9 @@
+# Local source/prompt files not needed in production deployment
+code_artifact.html
+prompt 1.txt
+הקמת מרכז גישור באילת.pdf
+מרכזי גישור ודיאלוג בקהילה.pdf
+תדריכי-הקמה-2-יוזמה-והקמה.pdf
+.vercel
+.DS_Store
+Thumbs.db
