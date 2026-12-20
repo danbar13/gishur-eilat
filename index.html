@@ -262,6 +262,27 @@
               הקמת צוות היגוי מקצועי לקידום היוזמה להקמת מרכז גישור ודיאלוג עירוני בעיר אילת, לטובת כלל תושבי העיר וחבל אילות.
             </p>
           </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                <line x1="8" y1="7" x2="16" y2="7"/>
+                <line x1="8" y1="11" x2="14" y2="11"/>
+              </svg>
+            </div>
+            <h3 class="card-title">מרכז ידע ועדכונים מקצועיים</h3>
+            <p class="card-text">
+              ריכוז והנגשה של מידע מקצועי עדכני, מאמרים, פסיקה וסוגיות בוערות מעולם הגישור ויישוב הסכסוכים — לשמירה על רלוונטיות והתפתחות מתמדת של חברי הקהילה.
+            </p>
+            <a href="#links" id="jumpToArticlesLink" class="inline-link" style="margin-top: auto;">
+              <span>למאמרים המקצועיים</span>
+              <svg class="rtl-flip" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </a>
+          </article>
         </div>
       </div>
     </section>
@@ -381,11 +402,40 @@
             <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">הכל (9)</button>
             <button type="button" class="filter-chip" data-filter="gov" aria-pressed="false">גופי מדינה וזכויות (3)</button>
             <button type="button" class="filter-chip" data-filter="org" aria-pressed="false">ארגונים ומאגרים (6)</button>
+            <button type="button" class="filter-chip" data-filter="articles" aria-pressed="false">מאמרים מקצועיים (20)</button>
           </div>
         </div>
 
         <div id="linksGrid" class="links-grid" aria-live="polite">
           <!-- Populated via app.js -->
+        </div>
+
+        <div id="articlesContainer" class="articles-wrap" hidden aria-live="polite">
+          <div class="articles-subbar">
+            <div class="articles-subfilters" role="group" aria-label="סינון מאמרים מקצועיים לפי נושא">
+              <button type="button" class="subfilter-chip" data-article-topic="all" aria-pressed="true">כל המאמרים (20)</button>
+              <button type="button" class="subfilter-chip" data-article-topic="ai" aria-pressed="false">בינה מלאכותית בגישור (10)</button>
+              <button type="button" class="subfilter-chip" data-article-topic="ethics" aria-pressed="false">אתיקה בגישור (10)</button>
+            </div>
+            <span class="form-hint">לחיצה על כל שורה תפתח את המאמר במקורו בחלון חדש</span>
+          </div>
+
+          <div class="articles-table-card">
+            <table class="articles-table" aria-label="טבלת מאמרים מקצועיים בגישור">
+              <thead>
+                <tr>
+                  <th scope="col">מאמר ותקציר</th>
+                  <th scope="col">נושא ושפה</th>
+                  <th scope="col">מקור / מחבר</th>
+                  <th scope="col">תאריך</th>
+                  <th scope="col">פתיחה</th>
+                </tr>
+              </thead>
+              <tbody id="articlesTableBody">
+                <!-- Populated via app.js -->
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
