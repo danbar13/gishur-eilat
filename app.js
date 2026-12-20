@@ -10,9 +10,9 @@
 
   const usefulLinks = [
     {
-      title: 'מחלקת הגישור במשרד המשפטים',
+      title: 'מחלקת הגישור – הנהלת בתי המשפט ומשרד המשפטים',
       domain: 'gov.il',
-      url: 'https://www.gov.il/he/departments/topics/mediation_in_courts/govil-landing-page',
+      url: 'https://www.gov.il/he/pages/mediation_department',
       category: 'gov',
       label: 'גוף ממשלתי'
     },
@@ -33,7 +33,7 @@
     {
       title: 'כל זכות – מרכזי הגישור והדיאלוג בקהילה',
       domain: 'kolzchut.org.il',
-      url: 'https://www.kolzchut.org.il/',
+      url: 'https://www.kolzchut.org.il/he/%D7%9E%D7%A8%D7%9B%D7%96%D7%99_%D7%94%D7%92%D7%99%D7%A9%D7%95%D7%A8_%D7%95%D7%94%D7%93%D7%99%D7%90%D7%9C%D7%95%D7%92_%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94',
       category: 'gov',
       label: 'מידע וזכויות'
     },
